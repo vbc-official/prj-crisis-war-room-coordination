@@ -1,0 +1,17 @@
+{
+  "name": "prj-crisis-war-room-coordination",
+  "displayName": "Coordinating Cross-Functional War Rooms During Major Business Crises (Điều phối War Room liên phòng ban khi xảy ra khủng hoảng doanh nghiệp)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/prj-crisis-war-room-coordination",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Coordinating Cross-Functional War Rooms During Major Business Crises | Điều phối War Room liên phòng ban khi xảy ra khủng hoảng doanh nghiệp - Thiết lập cấu trúc phòng chiến lược",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply prj-crisis-war-room-coordination (Điều phối War Room liên phòng ban khi xảy ra khủng hoảng doanh nghiệp) to my current task",
+    "Validate inputs and checklist for prj-crisis-war-room-coordination"
+  ]
+}
